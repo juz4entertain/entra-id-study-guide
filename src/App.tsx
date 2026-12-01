@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BrowserRouter, Route, Routes, Navigate } from 'react-router-dom';
+import { HashRouter, Route, Routes, Navigate } from 'react-router-dom';
 import { ProgressProvider } from './context/ProgressContext';
 import { loadManifest } from './lib/data';
 import type { CourseManifest } from './types/course';
@@ -78,9 +78,9 @@ function AppShell() {
 export default function App() {
   return (
     <ProgressProvider>
-      <BrowserRouter>
+      <HashRouter>
         <AppShell />
-      </BrowserRouter>
+      </HashRouter>
     </ProgressProvider>
   );
 }
